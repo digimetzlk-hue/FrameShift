@@ -10,7 +10,7 @@ One night the sky over Kandy breaks. Brandt, who repairs radios, gets a talking 
 
 **[Download the newest version](https://github.com/digimetzlk-hue/FrameShift/releases/latest)**
 
-1. Download `FrameShift-1.0-windows.zip`.
+1. Download the ZIP file, its name ends with `windows.zip`.
 2. Unpack it, but not into "Program Files", because the game saves in its own folder.
 3. Start `FrameShift.exe`.
 
